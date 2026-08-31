@@ -111,7 +111,7 @@ end
 
 # >>> mamba initialize >>>
 # !! Contents within this block are managed by 'mamba shell init' !!
-set -gx MAMBA_EXE "/usr/local/bin/mamba"
+set -gx MAMBA_EXE "/usr/local/Caskroom/miniforge/base/condabin/mamba"
 set -gx MAMBA_ROOT_PREFIX "/Users/sushuai/.local/share/mamba"
 $MAMBA_EXE shell hook --shell fish --root-prefix $MAMBA_ROOT_PREFIX | source
 # <<< mamba initialize <<<
