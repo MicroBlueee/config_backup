@@ -134,6 +134,7 @@
           "omnigraffle"
           "mactex"
           "affinity"
+          "ibkr"
         ];
         masApps = {
           "WeChat" = 836500024;
