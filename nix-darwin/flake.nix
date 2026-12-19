@@ -2,7 +2,7 @@
   description = "Example nix-darwin system flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-26.05-darwin";
+    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?shallow=1&ref=nixpkgs-26.05-darwin";
     nix-darwin.url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
     nix-homebrew.url = "github:zhaofengli-wip/nix-homebrew";
@@ -85,11 +85,8 @@
         brews = [
           "mas"
           "fzf"
-          "ghcup"
-          "unar"
-          "deno"
-          # "ollama"
-          # "micromamba"
+          # "ghcup"
+          # "unar"
           "rustup"
           "mole"
           "nushell"
@@ -132,9 +129,8 @@
           "font-google-sans-code"
           # "thaw"
           "omnigraffle"
-          "mactex"
+          # "mactex"
           "affinity"
-          "ibkr"
         ];
         masApps = {
           "WeChat" = 836500024;
